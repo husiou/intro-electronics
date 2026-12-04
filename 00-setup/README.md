@@ -7,8 +7,8 @@
 
 - Create the personal workspace described in the root README.
 - Choose a circuit simulator and a programming language you can run locally.
-- Start a lab notebook (paper or digital) and a Git repository for your own
-  work.
+- Start a lab notebook (paper or digital; lined or graph paper both work)
+  and a Git repository for your own work.
 - Check that your C compiler, simulator, and Git are available. You already
   have programming experience, so use this time to verify the tools rather
   than repeat introductory programming.
