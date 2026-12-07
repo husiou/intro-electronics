@@ -1,0 +1,180 @@
+1. binary numbers
+computers represent numbers in bits
+numbers use ten digits, called base 10
+computers use binary, base 2
+
+0 = low voltage/off
+1 = high voltage/on
+
+4 bits = nibble
+8 bits = byte
+
+2. conversion
+multiple each weight by its corresponding bit
+1101 = 8 + 4 + 2(0) + 1 = 13
+
+decimal to binary
+findlargest powers of two that add up to given number
+13 = 8 + 4 + 1 
+
+3. hexadecimal
+hex uses digits 0-9, and letters a-f to represent all binary combinations from 0000 to 1111
+
+Binary fundamentals quiz
+5 questions
+
+1. Convert 1010₂ into decimal.
+8
+10
+12
+14
+
+Correct
+
+8 + 0 + 2 + 0 = 10.
+
+2. Convert decimal 14 into four-bit binary.
+1010
+1100
+1110
+1111
+
+Correct
+
+8 + 4 + 2 = 14.
+
+3. What is hexadecimal B in decimal?
+10
+11
+12
+13
+
+Correct
+
+Hexadecimal A = 10, B = 11.
+
+4. How many unique combinations can four bits represent?
+4
+8
+16
+32
+
+Correct
+
+2⁴ = 16.
+
+5. What is 1111₂ in decimal?
+13
+14
+15
+16
+
+Correct
+
+8 + 4 + 2 + 1 = 15.
+5/5 correct
+
+4.
+twos complement: a system to reprsent bit patterns as signed numbers (neg to pos)
+for a four bit signed number, the leftmost bit has a negative weight
+
+1111 = (-8 + 4 + 2 + 1) = -1
+ - this is why signed has same magnitude of range as unsigned, but half is negative
+
+to convert from positive to negative, invert and add
+invert bits 0011 -> 1100
+add one
+1101 = -3 (-8 + 4 + 1) = -3
+
+fixed width arithmetic:
+if you add a number to a 4 bit sequence, but it has nowhere to add it, a carry out sequence is result
+1111 + 0001 = 10000, instead we say result is 0000, carry out is 1 (thats the 1 bit beyond sequence)
+
+signed overflow occurs when mathematical result isn't in the signed range, which is different from carry out which tells us that an additional bit was produced
+
+Problem 1
+
+Interpret 1010 as:
+
+    An unsigned four-bit number.
+ 	- 10
+
+    A signed two's-complement four-bit number.
+	- 0000 carry out 1 because 1010 is negative 6
+
+2
+0101 + 0011
+= 1000
+carry out: none
+signed overflow: 1 (yes)
+
+3
+1000
+carry out: none
+signed overflow: 1 (yes)
+
+1100+1101
+
+Tell me:
+
+    What is A as a signed number?
+
+    What is B as a signed number?
+
+    What are the four result bits?
+
+    Is there a carry-out?
+
+    Is there signed overflow?
+
+Take your time. I want you to apply the five-step process independently.
+
+-4 and -3. result bit is 1001 with carry out and signed overflow no bc its -7
+
+key idea
+range in signed is -2^n+1 to 2^n+1 -1
+
+sign extension and truncation
+
+extension
+
+- components can use different bit representations for numbers
+
+the rule is : copy the leftmost bit into every new position
+
+1010 = 11111010
+
+0011 = 00000011
+
+truncation
+remove first 4 bits, you just lose data
+
+
+
+
+ASSESSMENT
+ASSESSMENT
+a - 1101 = 11111101
+this represents the same value, which is -3
+
+b - 0110
+6
+
+c - 0110 + 0011
+result: 1001
+carry out: 0
+signed overflow: 1 (9 not in range)
+
+d - 1011 + 1010
+a: -5
+b: -6
+
+bit result: 0101
+carry out: 1
+signed overflow: 1
+
+e
+ - because thats the mathematical range with two-s complement
+ - carry out are bits greater than our 4 bit sequence, signed overflow is just resultant bit sequence not in range
+ - sign extension preserves values
+
