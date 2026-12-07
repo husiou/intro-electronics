@@ -1,14 +1,16 @@
 # 00 — Setup and study method
 
-**Time:** 2–3 hours before Week 1; this is not part of the 160-hour schedule.
+**Time:** 2–3 hours before Unit 1; this is not part of the 160-hour schedule.
 **Prerequisite:** none.
 
 ## Set up
 
-- Create the personal workspace described in the root README.
+- Keep your notes and work in the folder for the unit they belong to. You can
+  create subfolders within a unit for code, calculations, schematics,
+  simulations, measurements, or project logs.
 - Choose a circuit simulator and a programming language you can run locally.
-- Start a lab notebook (paper or digital; lined or graph paper both work)
-  and a Git repository for your own work.
+- Start a lab notebook (paper or digital; lined or graph paper both work).
+  Keep digital notes and deliverables in their corresponding unit folders.
 - Check that your C compiler, simulator, and Git are available. You already
   have programming experience, so use this time to verify the tools rather
   than repeat introductory programming.
